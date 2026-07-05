@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hms.API/Hms.API.csproj" />
+  <Project Path="Hms.Application/Hms.Application.csproj" />
+  <Project Path="Hms.Domain/Hms.Domain.csproj" />
+  <Project Path="Hms.Infrastructure/Hms.Infrastructure.csproj" />
+</Solution>
